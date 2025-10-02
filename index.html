@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>リアクションクラッカー</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>リアクションクラッカー</h1>
+    <section class="hud">
+      <div class="hud__panel">
+        <p><strong>スコア:</strong> <span id="score">0</span></p>
+        <p><strong>ミス:</strong> <span id="misses">0</span></p>
+        <p><strong>残り時間:</strong> <span id="time">30.0</span> 秒</p>
+      </div>
+      <div class="hud__panel">
+        <p><strong>平均反応時間:</strong> <span id="reaction">0</span> ms</p>
+        <p><strong>ベストスコア:</strong> <span id="best">0</span></p>
+      </div>
+    </section>
+
+    <canvas id="stage" width="720" height="480" aria-label="クラッカーゲームのプレイフィールド"></canvas>
+
+    <section class="controls">
+      <button id="start">スタート</button>
+      <p class="hint">
+        点滅するクラッカーを素早くクリックしてスコアを稼ぎましょう。<br />
+        クラッカーを逃すとミスになります。タイマーが0になる前に最高記録を更新しよう！
+      </p>
+    </section>
+  </main>
+
+  <dialog id="result">
+    <h2>ゲーム終了！</h2>
+    <p class="result__score">最終スコア: <span id="final-score">0</span></p>
+    <p class="result__misses">ミス: <span id="final-misses">0</span></p>
+    <p class="result__reaction">平均反応時間: <span id="final-reaction">0</span> ms</p>
+    <button id="restart">もう一度</button>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
